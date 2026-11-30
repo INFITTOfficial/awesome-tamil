@@ -175,6 +175,7 @@
 0. தமிழ் இணைய கல்விக்கழகம் - த.இ.க. வலை - http://www.tamilvu.org/
 1. தமிழ் பா தேடல் - search on poetry- https://github.com/seekshiva/tamil-paa-thedal
 2. தமிழில் உள்ள எண்கள் எண்குறியீடுகள் பற்றிய - https://github.com/julienmalard/ennikkai/
+3. தமிழ் நாட்காட்டி 2027 (CC BY 4.0) - https://github.com/xiaohou31549/tamil-calendar-data - https://tamilcalendarsheet.com/
 
 # பட்டியல்கள்
 1. த.இ.க மென்பொருள் பட்டியல் http://www.tamilvu.org/coresite/html/cwsoftlist.htm
